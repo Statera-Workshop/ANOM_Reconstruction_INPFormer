@@ -1,0 +1,17 @@
+{
+ "name": "ua_inp_former",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, AUROC above 0.6",
+ "metric": "AUROC",
+ "value": 0.9077,
+ "chance": 0.5,
+ "first10_loss": 1.76983,
+ "last10_loss": 0.25553,
+ "gpu_h": 0.012,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-21 08:16",
+ "notes": "INP-Former (Luo et al. 2025) reduced: 8x8 tokens from the frozen ResNet-18 (paper: DINOv2 ViT), 6 learnable queries cross-attend to the image's own tokens to form intrinsic normal prototypes, 2-layer INP-guided decoder (attention keys/values = prototypes only); loss = soft-mined cosine distance (gamma 3) + INP coherence; score = max (1 - cos); normal train 7433, test 6699 (4848 anomalies); steps 3000; seed 777"
+}
